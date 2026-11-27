@@ -137,3 +137,9 @@ Run the PHPUnit test suite:
 ```bash
 php artisan test
 ```
+
+---
+
+## Related Repository
+
+- **Frontend SPA:** [https://github.com/SalmanFrs/invtrack-web](https://github.com/SalmanFrs/invtrack-web)
