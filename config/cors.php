@@ -19,8 +19,11 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => array_filter(explode(',', env('FRONTEND_URL', 'http://localhost:5173'))),
-
+    'allowed_origins' => array_values(array_unique(array_filter(array_map('trim', array_merge(
+        explode(',', env('FRONTEND_URL', 'http://localhost:5173')),
+        ['https://invtrack-web.vercel.app']
+    ))))),
+    
     'allowed_origins_patterns' => [],
 
     'allowed_headers' => ['*'],
